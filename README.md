@@ -132,3 +132,6 @@ classificador-sentimentos/
 ## 📄 Licença
 
 Projeto de estudo, livre para uso e adaptação.
+
+
+https://github.com/user-attachments/assets/eb582fcd-83a0-4112-91d6-2583ccefec4d
