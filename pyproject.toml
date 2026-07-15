@@ -1,0 +1,11 @@
+[project]
+name = "classificador-sentimentos"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.59.2",
+    "torch>=2.13.0",
+    "transformers>=5.13.1",
+]
